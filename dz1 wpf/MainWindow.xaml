@@ -1,0 +1,42 @@
+﻿<Window x:Class="dz1_wpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:dz1_wpf"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Поле для коэффициента a -->
+        <TextBlock Grid.Row="0" Grid.Column="0" Text="a:" VerticalAlignment="Center" Margin="0,0,10,10"/>
+        <TextBox Grid.Row="0" Grid.Column="1" Name="ATextBox" Margin="0,0,0,10" Height="25"/>
+
+        <!-- Поле для коэффициента b -->
+        <TextBlock Grid.Row="1" Grid.Column="0" Text="b:" VerticalAlignment="Center" Margin="0,0,10,10"/>
+        <TextBox Grid.Row="1" Grid.Column="1" Name="BTextBox" Margin="0,0,0,10" Height="25"/>
+
+        <!-- Поле для коэффициента c -->
+        <TextBlock Grid.Row="2" Grid.Column="0" Text="c:" VerticalAlignment="Center" Margin="0,0,10,10"/>
+        <TextBox Grid.Row="2" Grid.Column="1" Name="CTextBox" Margin="0,0,0,20" Height="25"/>
+
+        <!-- Кнопка "Решить" -->
+        <Button Grid.Row="3" Grid.ColumnSpan="2" Content="Решить" Name="SolveButton"
+                Click="SolveButton_Click" Width="100" Height="30" HorizontalAlignment="Center"/>
+
+        <!-- Поле для вывода результата -->
+        <TextBlock Grid.Row="4" Grid.ColumnSpan="2" Name="ResultTextBlock"
+                   Margin="0,20,0,0" TextWrapping="Wrap" FontSize="14"/>
+    </Grid>
+</Window>
